@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>Withings OAuth Redirect</title></head>
+  <body style="font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px;">
+    <h1>Withings OAuth Redirect</h1>
+    <p>If you see a <code>?code=</code> parameter in the URL bar, copy the full URL (or just the code) back to Clawgate.</p>
+    <p><strong>URL:</strong></p>
+    <pre id="u" style="white-space: pre-wrap; word-break: break-word; padding: 12px; background: #f5f5f5; border-radius: 8px;"></pre>
+    <script>
+      document.getElementById('u').textContent = window.location.href;
+    </script>
+  </body>
+</html>
